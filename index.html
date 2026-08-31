@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 재미있고 활기찬 페이지 제목 -->
+    <title>🚀 중력을 거스르는 코딩 여행! 안티그래비티 탐험대 탑승 완료 🎈</title>
+    <!-- 구글 폰트 (Pretendard 스타일의 세련된 한글 폰트: Noto Sans KR) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- 외부 스타일시트 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="pastel">
+    <!-- 축하 폭죽 효과가 그려질 전체화면 캔버스 -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- 전체 페이지 컨테이너 -->
+    <div class="app-container">
+        
+        <!-- 상단 헤더 및 무드 체인저(테마 전환) 영역 -->
+        <header class="header">
+            <div class="logo-area">
+                <span class="logo-icon">🚀</span>
+                <span class="logo-text">Antigravity Vibe</span>
+            </div>
+            
+            <!-- 테마 선택 버튼 그룹 (3가지 밝은 무드) -->
+            <div class="theme-selector" role="group" aria-label="테마 변경">
+                <span class="theme-label">✨ 테마 무드:</span>
+                <button class="theme-btn active" data-theme="pastel" title="부드럽고 감성적인 파스텔 톤">
+                    🌸 파스텔 드림
+                </button>
+                <button class="theme-btn" data-theme="warm" title="따뜻하고 에너지 넘치는 서니 웜톤">
+                    ☀️ 서니 코랄
+                </button>
+                <button class="theme-btn" data-theme="sky" title="청량하고 깔끔한 모던 스카이블루">
+                    🌊 모던 스카이
+                </button>
+            </div>
+        </header>
+
+        <!-- 메인 히어로 섹션 (재미있는 환영 인사 & 캐릭터 일러스트) -->
+        <section class="hero-section">
+            <div class="welcome-badge">
+                <span>🛸 [탑승 완료] 중력 탈출 코딩 프로젝트 가동!</span>
+            </div>
+            
+            <!-- 밝고 귀여운 안티그래비티 마스코트 캐릭터 이미지 -->
+            <div class="mascot-wrapper">
+                <img src="welcome_character.jpg" alt="무중력 코딩 우주비행사 캐릭터" class="mascot-img">
+                <div class="mascot-sparkle">✨</div>
+            </div>
+
+            <h1 class="hero-title">
+                어려운 코딩은 중력처럼 날려버려요! 🎈<br>
+                <span class="highlight-text">안티그래비티 코딩 우주선</span>에 오신 것을 환영해요!
+            </h1>
+            <p class="hero-description">
+                머릿속으로 상상한 아이디어를 대화하듯 편하게 말해보세요.<br>
+                마치 무중력 우주를 유영하듯 막힘없이 멋진 코딩이 펼쳐집니다! ✨
+            </p>
+
+            <div class="hero-actions">
+                <button id="celebrate-btn" class="btn btn-primary">
+                    <span class="btn-icon">🎊</span>
+                    <span>환영 폭죽 터뜨리기!</span>
+                </button>
+                <a href="#features" class="btn btn-secondary">
+                    <span>탐험대 가이드 둘러보기</span>
+                    <span class="btn-icon">👇</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- 안티그래비티 핵심 기능 소개 카드 섹션 -->
+        <section id="features" class="features-section">
+            <div class="section-header">
+                <h2 class="section-title">✨ 안티그래비티 우주선의 4가지 슈퍼 파워</h2>
+                <p class="section-subtitle">여러분의 코딩 여행을 200% 즐겁고 안전하게 만들어줄 특별한 기능들입니다.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- 카드 1: 바이브 코딩 -->
+                <div class="feature-card">
+                    <div class="card-icon bg-pastel-mint">💬</div>
+                    <h3 class="card-title">말만 하면 뚝딱! 바이브 코딩</h3>
+                    <p class="card-desc">
+                        복잡한 영문 문법은 이제 잊으세요! 한국어로 편안하게 대화하면 즉시 실제 동작하는 코드가 완성됩니다.
+                    </p>
+                    <div class="card-tag">#대화형개발</div>
+                </div>
+
+                <!-- 카드 2: 스마트 에이전트 -->
+                <div class="feature-card">
+                    <div class="card-icon bg-pastel-orange">🧠</div>
+                    <h3 class="card-title">척척박사 스마트 에이전트</h3>
+                    <p class="card-desc">
+                        어디서부터 시작해야 할지 몰라도 걱정 마세요. 꼼꼼한 계획과 순서를 먼저 세워 차근차근 안내합니다.
+                    </p>
+                    <div class="card-tag">#체계적인계획</div>
+                </div>
+
+                <!-- 카드 3: 안전한 개발 환경 -->
+                <div class="feature-card">
+                    <div class="card-icon bg-pastel-blue">🛡️</div>
+                    <h3 class="card-title">실수 없는 안전 &amp; 보안 방패</h3>
+                    <p class="card-desc">
+                        기존에 잘 동작하던 소중한 코드를 보호하고, 중요한 변경 전에는 항상 사용자분께 먼저 확인을 구합니다.
+                    </p>
+                    <div class="card-tag">#안심코딩</div>
+                </div>
+
+                <!-- 카드 4: 친절한 교육 설명 -->
+                <div class="feature-card">
+                    <div class="card-icon bg-pastel-purple">🎓</div>
+                    <h3 class="card-title">초보자 맞춤형 친절 과외선생님</h3>
+                    <p class="card-desc">
+                        "이 코드가 왜 필요한지" 궁금하셨나요? 모든 코드마다 알기 쉬운 한글 주석과 함께 친절히 설명해 드립니다.
+                    </p>
+                    <div class="card-tag">#교육친화적</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 첫걸음 인터랙티브 체크리스트 섹션 -->
+        <section class="mission-section">
+            <div class="mission-card">
+                <div class="mission-header">
+                    <div class="mission-title-group">
+                        <div class="mission-badge">🛸 MISSION</div>
+                        <h2 class="mission-title">🎯 나의 첫 번째 우주 탐사 미션</h2>
+                        <p class="mission-subtitle">하나씩 체크하며 안티그래비티의 기능을 경험해보세요!</p>
+                    </div>
+                    <!-- 진행률 표시 게이지 -->
+                    <div class="progress-container">
+                        <div class="progress-label">
+                            <span>미션 달성률</span>
+                            <span id="progress-percent">25%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div id="progress-bar-fill" class="progress-bar-fill" style="width: 25%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 체크리스트 항목들 -->
+                <div class="checklist" id="checklist">
+                    <label class="checklist-item completed">
+                        <input type="checkbox" checked disabled>
+                        <span class="custom-checkbox">✓</span>
+                        <span class="checklist-text">안티그래비티 설치 및 첫 프로젝트 열기 (완료!)</span>
+                    </label>
+
+                    <label class="checklist-item">
+                        <input type="checkbox" id="task-open-browser" checked>
+                        <span class="custom-checkbox">✓</span>
+                        <span class="checklist-text">브라우저에서 환영 웹페이지와 우주비행사 친구 만나기</span>
+                    </label>
+
+                    <label class="checklist-item">
+                        <input type="checkbox" id="task-theme">
+                        <span class="custom-checkbox">✓</span>
+                        <span class="checklist-text">상단 버튼을 눌러 마음에 드는 밝은 테마 색상으로 바꿔보기</span>
+                    </label>
+
+                    <label class="checklist-item">
+                        <input type="checkbox" id="task-celebrate">
+                        <span class="custom-checkbox">✓</span>
+                        <span class="checklist-text">환영 폭죽 버튼을 눌러 축하 파티 열어보기</span>
+                    </label>
+
+                    <label class="checklist-item">
+                        <input type="checkbox" id="task-custom-vibe">
+                        <span class="custom-checkbox">✓</span>
+                        <span class="checklist-text">안티그래비티에게 다음 아이디어 제안해보기</span>
+                    </label>
+                </div>
+                
+                <div id="completion-message" class="completion-message hidden">
+                    🎉 모든 미션을 달성하셨습니다! 이제 당신도 멋진 바이브 코더입니다! 🚀
+                </div>
+            </div>
+        </section>
+
+        <!-- 퀵 스타트 가이드 팁 섹션 -->
+        <section class="tips-section">
+            <h2 class="section-title">💡 바이브 코딩을 200% 즐기는 꿀팁</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <span class="tip-number">1</span>
+                    <h4>편안하게 이야기하세요</h4>
+                    <p>"로그인 화면을 예쁘게 만들어줘", "배경을 노란색으로 바꿔줘"처럼 친구에게 부탁하듯 말하면 됩니다.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-number">2</span>
+                    <h4>질문하고 피드백을 주세요</h4>
+                    <p>코드가 마음에 들지 않거나 동작이 이상할 때는 언제든 "여기를 이렇게 바꿔줘"라고 피드백해 주세요.</p>
+                </div>
+                <div class="tip-card">
+                    <span class="tip-number">3</span>
+                    <h4>단계별로 천천히 완성해보세요</h4>
+                    <p>작고 확실한 기능부터 하나씩 완성해 나가는 것이 가장 쉽고 재미있는 코딩 방법입니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 하단 푸터 -->
+        <footer class="footer">
+            <p>Made with ❤️ by <strong>Antigravity Pair Programmer</strong></p>
+            <p class="footer-sub">즐거운 바이브 코딩 여행이 되시기를 진심으로 응원합니다!</p>
+        </footer>
+
+    </div>
+
+    <!-- 스크립트 연결 -->
+    <script src="script.js"></script>
+</body>
+</html>
